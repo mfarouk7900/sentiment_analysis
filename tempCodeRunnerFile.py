@@ -1,0 +1,1 @@
+sentiment_pipeline = load_model()
